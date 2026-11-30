@@ -15,6 +15,15 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
+      - name: Require README stats token
+        env:
+          README_STATS_TOKEN: ${{ secrets.README_STATS_TOKEN }}
+        run: |
+          if [ -z "$README_STATS_TOKEN" ]; then
+            echo "::error::Add a README_STATS_TOKEN repository secret with read:user and public_repo scopes (and repo for private repositories)."
+            exit 1
+          fi
+
       # ------------------ STATS ------------------
 
       - name: Generate stats card (dark)
@@ -23,7 +32,8 @@ jobs:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&theme=dark
           path: profile/stats-dark.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.README_STATS_TOKEN }}
+          fail_on_error: true
 
       - name: Generate stats card (light)
         uses: readme-tools/github-readme-stats-action@v1
@@ -31,7 +41,8 @@ jobs:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&theme=default
           path: profile/stats-light.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.README_STATS_TOKEN }}
+          fail_on_error: true
 
       # ------------------ TOP LANGS ------------------
 

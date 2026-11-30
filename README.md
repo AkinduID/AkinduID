@@ -244,26 +244,6 @@ I enjoy creating intelligent and interactive systems by combining embedded hardw
                     </a>
                 </td>
             </tr>
-            <tr>
-                <td>Documentation</td>
-                <td>
-                  <a href="https://www.latex-project.org/"/>
-                    <img src = "https://img.shields.io/badge/LaTeX-00A0A0?logo=latex&logoColor=fff"/>
-                  </a>
-                  <a href="https://www.markdownguide.org/">
-                        <img src="https://img.shields.io/badge/Markdown-000000?style=flat&logo=markdown&logoColor=white"/>
-                  </a>
-                  <a href="https://www.mkdocs.org/">
-                        <img src="https://img.shields.io/badge/MkDocs-526CFE?logo=materialformkdocs&logoColor=fff"/>
-                  </a>
-                  <a href="https://about.readthedocs.com/">
-                        <img src="https://img.shields.io/badge/Read%20the%20Docs-8CA1AF?logo=readthedocs&logoColor=fff"/>
-                  </a>
-                  <a href="https://www.sphinx-doc.org/en/master/">
-                        <img src="https://img.shields.io/badge/Sphinx-000?logo=sphinx&logoColor=fff"/>
-                  </a>
-                </td>
-            </tr>
         </tbody>
     </table>
 
@@ -273,49 +253,13 @@ I enjoy creating intelligent and interactive systems by combining embedded hardw
 
 ###
 
-<div align="left">
-  <a href="https://stackoverflow.com">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/stackoverflow/default.svg" width="42" height="30" alt="stackoverflow logo" />
-</a>
-
-<a href="https://www.hackerrank.com/profile/AkinduID">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/hackerrank/default.svg" width="42" height="30" alt="hackerrank logo" />
-</a>
-
-<a href="https://discord.com">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="42" height="30" alt="discord logo" />
-</a>
-
-<a href="https://www.behance.net/akinduid">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/behance/default.svg" width="42" height="30" alt="behance logo" />
-</a>
-
-<a href="https://linkedin.com/in/akinduid">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="42" height="30" alt="linkedin logo" />
-</a>
-
-<a href="https://twitter.com/akindu_id">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="42" height="30" alt="twitter logo" />
-</a>
-
-<a href="https://facebook.com/akindu.id/">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/facebook/default.svg" width="42" height="30" alt="facebook logo" />
-</a>
-
-<a href="https://instagram.com/akindu.id/">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="42" height="30" alt="instagram logo" />
-</a>
-
-<a href="mailto:akinduid@gmail.com">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="42" height="30" alt="gmail logo" />
-</a>
-
-<a href="mailto:akinduid100@outlook.com">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/microsoft-outlook/default.svg" width="42" height="30" alt="microsoft-outlook logo" />
-</a>
-
-  
-</div>
+[HackerRank](https://www.hackerrank.com/profile/AkinduID) ·
+[Behance](https://www.behance.net/akinduid) ·
+[LinkedIn](https://linkedin.com/in/akinduid) ·
+[Twitter](https://twitter.com/akindu_id) ·
+[Facebook](https://facebook.com/akindu.id/) ·
+[Instagram](https://instagram.com/akindu.id/) ·
+[Email](mailto:akinduid@gmail.com)
 
 ###
 
