@@ -4,17 +4,12 @@ I enjoy creating intelligent and interactive systems by combining embedded hardw
 
 <h2 align="left">Github Stats</h3>
 <div align="center">
-  
-<img src="https://raw.githubusercontent.com/akinduid/akinduid/main/profile/stats-dark.svg#gh-dark-mode-only" alt="Stats" />
-<img src="https://raw.githubusercontent.com/akinduid/akinduid/main/profile/stats-light.svg#gh-light-mode-only" alt="Stats" />
-<img src="https://raw.githubusercontent.com/akinduid/akinduid/main/profile/top-langs-dark.svg#gh-dark-mode-only" alt="Top Langs" />
-<img src="https://raw.githubusercontent.com/akinduid/akinduid/main/profile/top-langs-light.svg#gh-light-mode-only" alt="Top Langs" />
-</div>
 
-<!-- <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=akinduid&rank_icon=github&show=prs_merged_percentage&hide=contribs,issues&show_icons=true&custom_title=Open%20Source%20Contributions&bg_color=1a101c25&icon_color=9595ea&text_color=ffffff&title_color=9595ea&border_radius=10&border_color=6b4176#gh-dark-mode-only" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akinduid&hide=Powershell,Makefile,Javascript,Perl,Pascal,Shell,Cmake,Tcl,Jupyter%20Notebook&layout=compact&langs_count=5&custom_title=Most%20Used%20Languages&card_width=470px&bg_color=1a101c25&text_color=ffffff&title_color=9595ea&border_radius=10&border_color=6b4176#gh-dark-mode-only" height="150" alt="languages graph"  />
-</div> -->
+<img src="https://github-readme-stats.vercel.app/api?username=akinduid&rank_icon=github&show=prs_merged_percentage&hide=contribs,issues&show_icons=true&custom_title=Open%20Source%20Contributions&bg_color=1a101c25&icon_color=9595ea&text_color=ffffff&title_color=9595ea&border_radius=10&border_color=6b4176#gh-dark-mode-only" height="150" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=akinduid&rank_icon=github&show=prs_merged_percentage&hide=contribs,issues&show_icons=true&custom_title=Open%20Source%20Contributions&bg_color=ffffff&icon_color=6b4176&text_color=333333&title_color=6b4176&border_radius=10&border_color=d1d5db#gh-light-mode-only" height="150" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akinduid&hide=C,Powershell,Makefile,Javascript,Perl,Pascal,Shell,Cmake,Tcl,Jupyter%20Notebook&layout=compact&langs_count=5&custom_title=Most%20Used%20Languages&card_width=470px&bg_color=1a101c25&text_color=ffffff&title_color=9595ea&border_radius=10&border_color=6b4176#gh-dark-mode-only" height="150" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akinduid&hide=C,Powershell,Makefile,Javascript,Perl,Pascal,Shell,Cmake,Tcl,Jupyter%20Notebook&layout=compact&langs_count=5&custom_title=Most%20Used%20Languages&card_width=470px&bg_color=ffffff&text_color=333333&title_color=6b4176&border_radius=10&border_color=d1d5db#gh-light-mode-only" height="150" alt="Top languages" />
+</div>
 
 ###
 
