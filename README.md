@@ -249,20 +249,6 @@ I enjoy creating intelligent and interactive systems by combining embedded hardw
 
 ###
 
-<h2 align="left">Connect with Me</h3>
-
-###
-
-[HackerRank](https://www.hackerrank.com/profile/AkinduID) ·
-[Behance](https://www.behance.net/akinduid) ·
-[LinkedIn](https://linkedin.com/in/akinduid) ·
-[Twitter](https://twitter.com/akindu_id) ·
-[Facebook](https://facebook.com/akindu.id/) ·
-[Instagram](https://instagram.com/akindu.id/) ·
-[Email](mailto:akinduid@gmail.com)
-
-###
-
 <img src="https://github.com/AkinduID/AkinduID/blob/main/profile/snake-dark.svg#gh-dark-mode-only" />
 <img src="https://github.com/AkinduID/AkinduID/blob/main/profile/snake-light.svg#gh-light-mode-only" />
 
